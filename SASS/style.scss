@@ -1,0 +1,38 @@
+$color-primary: #c4c4c4;
+$color-secondary: #005677;
+@mixin letra {
+  font-family: "Times New Roman", Times, serif;
+  background-color: $color-primary;
+  color: $color-secondary;
+}
+header {
+  background-color: #e5e5e5;
+  text-align: center;
+  h1 {
+    @include letra;
+    font-size: 35px;
+    font-weight: 700;
+  }
+}
+main {
+  h2 {
+    @include letra;
+    font-size: 20px;
+  }
+  span {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+  }
+  li {
+    list-style: none;
+    font-family: "Times New Roman", Times, serif;
+  }
+  .puntos {
+    list-style: disc;
+    font-family: "Times New Roman", Times, serif;
+  }
+}
+footer {
+  text-align: center;
+  background-color: $color-secondary;
+}
